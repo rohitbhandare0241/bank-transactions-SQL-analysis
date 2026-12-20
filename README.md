@@ -29,8 +29,13 @@ docs/   Problem statement and insight report (PDF)
 ## SQL skills demonstrated
 JOIN / LEFT JOIN, GROUP BY, HAVING, CASE WHEN, subqueries, date functions,
 ALTER TABLE + UPDATE (derived columns), and a reusable VIEW for BI tools.
+
 ## Key findings- 1,500 accounts, 12,207 transactions worth over Rs. 28 crore.- Retail 69.8%, Premium 21.6%, Corporate 8.6% of customers.- 111 accounts have KYC Pending; 109 of them already transact
   successfully - a compliance risk.- UPI is the top channel (3,727 successful transactions).- Cheque Deposit has the highest failure rate (5.18%).- 634 transactions above Rs. 1,00,000 are candidates for manual review.
+
+  ## Dashboard:
+<img width="1377" height="776" alt="Screenshot 2026-12-20 223430" src="https://github.com/user-attachments/assets/6522a28a-1cc2-4e07-af3a-5b88a3f428b1" />
+
 
 ## Tools
 MySQL 8.0, MySQL Workbench 8.0, Power BI
