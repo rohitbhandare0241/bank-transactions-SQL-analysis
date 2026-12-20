@@ -33,7 +33,7 @@ ALTER TABLE + UPDATE (derived columns), and a reusable VIEW for BI tools.
   successfully - a compliance risk.- UPI is the top channel (3,727 successful transactions).- Cheque Deposit has the highest failure rate (5.18%).- 634 transactions above Rs. 1,00,000 are candidates for manual review.
 
 ## Tools
-MySQL 8.0, MySQL Workbench 8.0
+MySQL 8.0, MySQL Workbench 8.0, Power BI
 ## Credits
 - Problem statement, datasets and insight report: Rohit Bhandare
 - SQL analysis and extensions (age bands, monthly trends): Rohit Bhandare
